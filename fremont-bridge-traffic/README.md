@@ -6,6 +6,13 @@
 ## Data Overview & Tools
 
 ## Executive Summary
+### Overview of Findings
+
+### Busiest & Quietest Times
+
+### Change over Time
+
+### West vs East
 
 ## Recommendation
 
@@ -25,6 +32,8 @@ fremont-bridge-traffic/
 │
 ├── img/                                  # PNG images of charts & visuals
 │   ├── hour-of-day.png
+│   ├── day-of-week.png
+│   ├── monthly-trend.png
 │   ├── yearly-trend.png
 │   ├── yearly-trend-recent.png
 │   ├── hour-of-day-west-east.png
