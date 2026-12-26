@@ -8,17 +8,17 @@ The Midlife in the United States (MIDUS 3): Neuroscience Project, 2017-2022 is a
 This project will use the emotional suppression scores from the study to further explore the relationship between sex and emotional suppression to support our hypothesis that males are
 more inclined to suppress their emotions compared to females.
 
-Link to the data source can be found [here]().
+Link to the data source can be found [here](https://www.icpsr.umich.edu/web/NACDA/studies/38862/versions/V2/summary?tenant=icpsr&archive=nacda).
 
-The R script that cleaned and statistical analyzed the data can be found [here]().
+The R script that cleaned and statistical analyzed the data can be found [here](emotional-suppression.R).
 
-Read the full academic paper [here]().
+Read the full academic paper [here](docs/academic-research-paper.pdf).
 
-View the academic poster [here]().
+View the academic poster [here](docs/academic-poster.png).
 
 ## Data Overview & Tools
 
-The data comes from the [Midlife in the United States (MIDUS 3): Neuroscience Project, 2017-2022 (ICPSR 38862)]() on the National Archive of Computerized Data on Aging (NACDA).
+The data comes from the [Midlife in the United States (MIDUS 3): Neuroscience Project, 2017-2022 (ICPSR 38862)](https://www.icpsr.umich.edu/web/NACDA/studies/38862/versions/V2/summary?tenant=icpsr&archive=nacda) on the National Archive of Computerized Data on Aging (NACDA).
 
 - Sample: 170 participants aged 43 to 87 (M = 59.82), of whom 169 had a suppression score and were included in the analysis
 
