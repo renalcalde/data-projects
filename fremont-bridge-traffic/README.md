@@ -12,14 +12,14 @@ Insights and recommendations are provided based on the following questions:
 2. How has usage changed since 2012, and what does the recent trend suggest for next year?
 3. How do the east and west sidewalks differ?
 
-Link to the data source can be found [here]().
+Link to the data source can be found [here](https://data.seattle.gov/Transportation/Fremont-Bridge-Combined-Bicycle-and-Scooter-Counte/65db-xm6k/about_data).
 
-The SQL queries that clean & analyzed the dataset can be found [here]().
+The SQL queries that clean & analyzed the dataset can be found [here](fremont-bridge-traffic.sql).
 
-The PowerPoint presentation slides can be found [here]().
+The PowerPoint presentation slides can be found [here](docs/Fremont-Bridge-Traffic.pptx).
 
 ## Data Overview & Tools
-The data comes from the Seattle Department of Transportation's [Fremont Bridge - Combined Bicycle and Scooter Counter](), which contains 124K records. 
+The data comes from the Seattle Department of Transportation's [Fremont Bridge - Combined Bicycle and Scooter Counter](https://data.seattle.gov/Transportation/Fremont-Bridge-Combined-Bicycle-and-Scooter-Counte/65db-xm6k/about_data), which contains 124K records. This analysis uses the version last updated on December 11, 2026; because the dataset is updated monthly, newer versions may produce different results.
 
 **Tools:** PostgreSQL, Python (pandas, Matplotlib)
 
