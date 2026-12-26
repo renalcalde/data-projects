@@ -20,16 +20,16 @@ View the academic poster [here](docs/academic-poster.png).
 
 The data comes from the [Midlife in the United States (MIDUS 3): Neuroscience Project, 2017-2022 (ICPSR 38862)](https://www.icpsr.umich.edu/web/NACDA/studies/38862/versions/V2/summary?tenant=icpsr&archive=nacda) on the National Archive of Computerized Data on Aging (NACDA).
 
-- Sample: 170 participants aged 43 to 87 (M = 59.82), of whom 169 had a suppression score and were included in the analysis
+- **Sample**: 170 participants aged 43 to 87 (M = 59.82), of whom 169 had a suppression score and were included in the analysis
 
-- Measure: Mean score on the suppression items of the Emotion Regulation Questionnaire (ERQ), rated from 1 (strongly disagree) to 7 (strongly agree), where higher means more suppression
+- **Measure**: Mean score on the suppression items of the Emotion Regulation Questionnaire (ERQ), rated from 1 (strongly disagree) to 7 (strongly agree), where higher means more suppression
 
 **Tools**: R(Hmisc, ggplot2)
 
 ## Executive Summary
 
 ### Overview of Findings
-Male participants reported suppressing their emotions more than female participants (4.03 vs. 3.15 on a 7-point scale). The difference was statistically significant and fairly large, though it doesn't show why it exists.
+**Male participants reported suppressing their emotions more than female participants (4.03 vs. 3.15 on a 7-point scale)**. The difference was statistically significant and fairly large, though it doesn't show why it exists.
 
 ### Group Comparison:
 - Male participants had a higher suppression score (M = 4.03, SD = 1.08) than female participants (M = 3.15, SD = 1.17).
