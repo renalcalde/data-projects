@@ -562,7 +562,7 @@ east	    1126.58	        43.64
 west	    1455.01	        56.36
 
 Findings:
-- West sidewalk is busier with an average crossing per hour of 1455.01 (56.36%) than the east sidewalk average of 1126.58 (43.64%)
+- West sidewalk is busier with an average crossing per day of 1455.01 (56.36%) than the east sidewalk average of 1126.58 (43.64%)
 */
 
 -- Hour of Day
