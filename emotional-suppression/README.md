@@ -17,6 +17,7 @@ emotional-suppression/
 │   └── 38862-0001-Data.rda
 │
 ├── docs/                                 # Academic research paper
+│   ├── academic-poster.png
 │   └── academic-research-paper.pdf
 │
 ├── img/                                  # Data visualizations
